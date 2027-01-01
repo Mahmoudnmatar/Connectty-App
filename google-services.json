@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922855538072",
+    "project_id": "connectly-ccbab",
+    "storage_bucket": "connectly-ccbab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922855538072:android:21fbcb6f8a6b51da8f3fed",
+        "android_client_info": {
+          "package_name": "com.example.connectly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJO4lPOVUyW_9yyzzrKCUWbJJJx0xl3EU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

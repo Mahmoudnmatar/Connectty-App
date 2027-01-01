@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Connectly" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#3157D5</item>
+        <item name="colorSecondary">#6D83E8</item>
+        <item name="android:statusBarColor">#243FA8</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
